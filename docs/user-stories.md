@@ -1,8 +1,8 @@
 # Planned Feature: AI Insight Assistant
 
-**Status:** Planned (product spec, not built yet)
-**Project:** Financial Market & Company Performance Analyzer
-**Author:** Rajeev Eaga · December 2026
+- **Status:** Planned (product spec, not built yet)
+- **Project:** Financial Market & Company Performance Analyzer
+- **Author:** Rajeev Eaga · December 2026
 
 ## Problem
 
